@@ -1,0 +1,2 @@
+source /Users/admin/esp5/esp32h2_thread_node/build/gdbinit/symbols
+source /Users/admin/esp5/esp32h2_thread_node/build/gdbinit/connect

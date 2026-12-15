@@ -1,0 +1,43 @@
+dependencies:
+  espressif/esp_ot_cli_extension:
+    component_hash: 471c8b346cbdefde32bde48c68333ab6b3f8eb07db81afe3f16c0915012c65f0
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.0'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 0.4.7
+  espressif/iperf:
+    component_hash: 2eb3fb408154a0b5974876242264b263d46537d1c2d22b7ffa9de9e284f09978
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=4.3'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 0.1.2
+  espressif/led_strip:
+    component_hash: 027f68f2b57b0dca1d68dff6cc1139d9093825aa808c2bc3ca42bb2ce530fce9
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.2'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 3.1.1
+  idf:
+    source:
+      type: idf
+    version: 5.5.6
+direct_dependencies:
+- espressif/esp_ot_cli_extension
+- espressif/iperf
+- espressif/led_strip
+- idf
+manifest_hash: 803d80a08697772e6b11b1364ac8b96717903b4f75b28339689b5bdbbb79b6b9
+target: esp32h2
+version: 2.0.0
