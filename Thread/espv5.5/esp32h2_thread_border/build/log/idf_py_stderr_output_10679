@@ -1,0 +1,15 @@
+Command: cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=/Users/admin/.espressif/python_env/idf5.5_py3.14_env/bin/python -DESP_PLATFORM=1 -DCCACHE_ENABLE=0 /Users/admin/esp5/esp32h2_thread_border
+CMake Error at /Users/admin/esp5/esp-idf/tools/cmake/build.cmake:633 (message):
+  ERROR: The "path" field in the manifest file
+  "/Users/admin/esp5/esp-idf/examples/common_components/iperf/idf_component.yml"
+  does not point to a directory.  You can safely remove this field from the
+  manifest if this project is an example copied from a component repository.
+  The dependency will be downloaded from the ESP component registry.
+  Documentation:
+  https://docs.espressif.com/projects/idf-component-manager/en/latest/reference/manifest_file.html#override-path
+
+Call Stack (most recent call first):
+  /Users/admin/esp5/esp-idf/tools/cmake/project.cmake:752 (idf_build_process)
+  CMakeLists.txt:6 (project)
+
+
